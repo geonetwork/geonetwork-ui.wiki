@@ -8,6 +8,10 @@ Taken from https://www.geonetwork-opensource.org/_static/documents/gn-user-meeti
 
 ## Roadmap
 
+* Application architecture
+  * Enforcing guidelines and test coverage
+  * Consolidate subprojects structure and relationships (apps, shared libs...)
+  * Set up a strategy for loading and editing application settings
 * Record Search
   * Autocomplete, fuzzy search
   * Results count
