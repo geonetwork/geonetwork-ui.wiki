@@ -12,6 +12,7 @@ Taken from https://www.geonetwork-opensource.org/_static/documents/gn-user-meeti
   * Enforcing guidelines and test coverage
   * Consolidate subprojects structure and relationships (apps, shared libs...)
   * Set up a strategy for loading and editing application settings
+  * Application errors and user feedback handling strategy
 * Record Search
   * Autocomplete, fuzzy search
   * Results count
