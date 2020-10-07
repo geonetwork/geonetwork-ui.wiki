@@ -4,7 +4,7 @@ Taken from https://www.geonetwork-opensource.org/_static/documents/gn-user-meeti
 
 # Roadmap
 ## Code sprint May 2020
-_2 days_ with Francois Prunayre, Florent Gravin, Olivier Guyot - _Sponsored by Tittellus_
+_2 days_ with Francois Prunayre, Florent Gravin, Olivier Guyot - _Sponsored by titellus_
 * Discussion and reflexion about UI usecases
 * Identification of new usecases not covered by actual UI
   - Simple code base
