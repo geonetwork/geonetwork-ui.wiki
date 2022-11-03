@@ -1,3 +1,8 @@
+# This page is deprecated!
+
+The roadmap is now visible at https://github.com/orgs/geonetwork/projects/1
+
+
 ## General priorities
 
 Taken from https://www.geonetwork-opensource.org/_static/documents/gn-user-meeting-202006-GeonetworkMeeting-Session5.pdf
