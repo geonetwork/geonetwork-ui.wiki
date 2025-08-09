@@ -1,5 +1,6 @@
 * [[Home]]
-* [[geonetwork-ui roadmap](https://github.com/orgs/geonetwork/projects/1) (Project Board)
+* [GeoNetwork UI Documentation](https://geonetwork.github.io/geonetwork-ui/main/docs/)
+* [geonetwork-ui roadmap](https://github.com/orgs/geonetwork/projects/1)
 
 ----
 
