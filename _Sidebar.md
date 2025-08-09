@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Roadmap]]
+* [Roadmap](https://github.com/orgs/geonetwork/projects/1)
 
 ----
 
